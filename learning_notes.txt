@@ -1,0 +1,4 @@
+Today I learned:
+-How to create a repository on GitHub
+-Hoe to edit README
+-How to commit changes
